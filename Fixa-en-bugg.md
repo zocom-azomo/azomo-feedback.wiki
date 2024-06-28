@@ -6,7 +6,7 @@ Nedan följer en liten guide ifall man vill hjälpa till och fixa en bugg och hu
 
 ![Skärmavbild 2024-02-19 kl  13 44 25](https://github.com/zocom-azomo/azomo/assets/54267140/001b62cd-a37b-4bde-bde5-44e93f0bf19c)
 
-3. Välj repo där du vill att branchen ska skapas och där du tänkt utveckla. Ex. repo azomo-frontend eller repo azomo-backend.
+3. Välj repo där du vill att branchen ska skapas och där du tänkt utveckla. Ex. repo azomo-frontend eller repo azomo-backend. Skapa alltid din branch från `dev`.
 
 ![Skärmavbild 2024-02-19 kl  13 44 49](https://github.com/zocom-azomo/azomo/assets/54267140/a3ef96d3-231a-4764-b8e9-9961ed3978f2)
 
